@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    .image {
+      background-image: url('food1.jpg');
+      height: 900px;
+
+    }
+
+    .navbar-light .navbar-nav .nav-link {
+      color: white;
+
+    }
+    body{
+      background-color: black;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-success p-3  ">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold fs-3 text-light" href="#">FoodieHub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-auto fs-5 ">
+          <li class="nav-item">
+            <a class="nav-link fw-bold" aria-current="page" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold" href="#about"> About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold " href="#contact" tabindex="-1" aria="true">Contact</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle fw-bold" href="menu" id="navbarDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Menu
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#breakfast">Breakfast</a></li>
+              <li><a class="dropdown-item" href="#lunch">Lunch</a></li>
+
+              <li><a class="dropdown-item" href="#desert">Desert</a></li>
+              <li><a class="dropdown-item" href="#beverage">Beverages</a></li>
+            </ul>
+          </li>
+
+        </ul>
+        <form class="d-flex">
+          <button class="btn btn-outline-light " type="submit">Login</button>
+          <button class="btn btn-outline-light ms-3" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" id="home">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="grill.jpg" height="950px" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h1 class="text-center mb-4">Discover Exquisite Dishes and Culinary Delights!</h1>
+          <h5 class="text-center mb-5">Explore our menu and find your favorite dish!</h5>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="soup.jpg" height="950px" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h1 class="text-center mb-">Seamless Online Food Delivery Experience!</h1>
+          <h5 class="text-center mb-5">Order your favorite dish and get it delivered to your doorsteps!.</h5>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="mandhi1.png" height="950px" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h1 class="text-center mb-4">Tantalize Your Taste Buds Where Every Bite is an Adventure!</h1>
+          <h5 class="text-center mb-5">Experience the best of culinary delights with our exquisite dishes.</h5>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <div class="container  mt-5">
+    <h2 class="text-start p-5 text-white">Our Popular Dishes</h2>
+    <div class="row p-1 ps-4 mt-1 mb-5 ms-4">
+      <div class="col-4">
+        <div class="card" style="width: 20rem;">
+          <img src="naan.jpg" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Naan & Butter chicken</h5>
+            <h6 class="card-title"> ₹110</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-4">
+        <div class="card" style="width: 20rem;">
+          <img src="veganTiramisu.webp" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Vegan Tiramisu</h5>
+            <h6 class="card-title"> ₹110</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-4">
+        <div class="card" style="width: 20rem;">
+          <img src="mandhi.avif" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Mandhi</h5>
+            <h6 class="card-title"> ₹220</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div class="container p-0 mt-5 mb-5 w-100" id="about"
+    style="background-image: url(bg4.jpg); background-size: cover; background-position: center; ">
+
+    <div class=" container bg-light border border rounded p-5 mt-4 w-50 pt-5 w-50 mb-5" style="opacity: 0.8; ">
+      <div class="p-5 mt-3">
+        <h1> Why Choose Us?</h1>
+        <p>
+          At Foodie Hub, we are committed to delivering the best food experience with high-quality ingredients and
+          exceptional taste. Our dishes are prepared by expert chefs who focus on hygiene, freshness, and flavor in
+          every
+          bite. We ensure fast and reliable delivery so that your favorite meals reach you on time. With affordable
+          pricing and a wide variety of menu options, we aim to satisfy every customer. Your happiness and satisfaction
+          are our top priority, making us the perfect choice for delicious and trustworthy food service.
+        </p>
+      </div>
+    </div>
+  </div>
+  <br>
+
+
+
+
+  <div class=" container bg-success text-white text-center p-5 mt-5">
+    <h2>Special Offers!🎉</h2>
+    <p>Check out our latest deals and discounts.</p>
+  </div>
+
+
+
+
+  <div class="container border border-2 shadow mt-5" id="menu">
+    <h2 class="text-start p-5 text-center text-white">Menu</h2>
+    <div class="row p-1 ps-4">
+      <h3 class="mb-4 text-white" id="breakfast">Breakfast</h3>
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="naan.jpg" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Naan & Butter chicken</h5>
+            <h6 class="card-title"> ₹110</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="porota.jpg" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Porota & Beef</h5>
+            <h6 class="card-title"> ₹85</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="puttu.jpg" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Puttu & kadala</h5>
+            <h6 class="card-title"> ₹30</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="appam.jpg" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Appam & stew</h5>
+            <h6 class="card-title"> ₹70</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="row p-5 ps-4">
+      <h3 class="mb-3 text-white" id="lunch">Lunch</h3>
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="mandhi.avif" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Mandhi</h5>
+            <h6 class="card-title"> ₹220</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="alfam.jpg" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Alfam chicken</h5>
+            <h6 class="card-title"> ₹130</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="fried.jpg" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Fried Rice</h5>
+            <h6 class="card-title"> ₹110</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="thali.avif" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Thali</h5>
+            <h6 class="card-title"> ₹150</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="row p-5 ps-4">
+      <h3 class="mb-3 text-white" id="desert">Dessert</h3>
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="savory meals.jpg" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Savory Meals</h5>
+            <h6 class="card-title"> ₹220</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="cherrydelight.jpg" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Cherry Delight</h5>
+            <h6 class="card-title"> ₹130</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="veganTiramisu.webp" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Vegan Tiramisu</h5>
+            <h6 class="card-title"> ₹110</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width: 17rem;">
+          <img src="pistachiopudding.png" class="card-img-top" alt="..." height="300px">
+          <div class="card-body">
+            <h5 class="card-title">Pistachio Pudding</h5>
+            <h6 class="card-title"> ₹150</h6>
+            <a href="#" class="btn btn-success">Order now</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+  
+  <br>
+
+  <div class="container mt-5 " id="rating">
+    <h3 class="text-center mt-3 text-white">Review and Ratings</h3>
+    <div class="row">
+      <div class="col-12">
+        <div class="d-flex justify-content-between">
+          <h5 class="text-white">Quality</h5>
+        </div>
+        <div class="progress" style="height: 20px;">
+          <div class="progress-bar progress-bar-striped bg-success" role="progressbar" style="width: 90%"
+            aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>
+
+      <div class="col-12">
+        <div class="d-flex justify-content-between">
+          <h5 class="text-white">Service</h5>
+        </div>
+        <div class="progress" style="height: 20px;">
+          <div class="progress-bar progress-bar-striped bg-success" role="progressbar" style="width: 80%"
+            aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>
+
+      <div class="col-12">
+        <div class="d-flex justify-content-between">
+          <h5 class="text-white">Quantity</h5>
+        </div>
+        <div class="progress" style="height: 20px;">
+          <div class="progress-bar progress-bar-striped bg-success" role="progressbar" style="width: 100%"
+            aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>
+
+      <div class="col-12">
+        <div class="d-flex justify-content-between">
+          <h5 class="text-white">value for money</h5>
+        </div>
+        <div class="progress" style="height: 20px;">
+          <div class="progress-bar progress-bar-striped bg-success" role="progressbar" style="width: 85%"
+            aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>
+      <div class="col-12 mb-5">
+        <div class="d-flex justify-content-between">
+          <h5 class="text-white">Taste</h5>
+        </div>
+        <div class="progress" style="height: 20px;">
+          <div class="progress-bar progress-bar-striped bg-success" role="progressbar" style="width: 90%"
+            aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="py-5">
+    <div class="container " id=contact>
+      <h2 class="text-center mb-4 text-white">Contact Us</h2>
+      <form>
+        <div class="mb-3">
+          <label for="name" class="form-label text-white">Name</label>
+          <input type="text" class="form-control" placeholder="Enter your name">
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label text-white">Email address</label>
+          <input type="email" class="form-control" placeholder="Enter your email">
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label text-white">Message</label>
+          <textarea class="form-control" rows="4" placeholder="Enter your message"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary mb-3 ">Send Message</button>
+      </form>
+    </div>
+
+  </div>
+  <div>
+    <footer class="bg-success text-center ">
+      <div class="row align-items-center justify-content-center" style="font-family: Times New Roman; opacity: 0.9;">
+        <div class="col-2 mx-auto ">
+          <h5 class="text-light mt-5"><b class="text-dark">Available in:</b> <br>Kochi<br>Tvm<br>Ksrd</h5>
+          
+        </div>
+
+        <div class="col-2 mx-auto">
+          <h5 class="text-light mt-5"><b class="text-dark">Legal</b><br>Terms & condition<br>Legal Policy<br>Privacy policy</h5>
+          
+        </div>
+        <div class="col-2 mx-auto">
+          <h5 class="text-light mt-5"><b class="text-dark">Contact us</b><br>Help & support<br>Partner with us<br>Ride with us</h5>
+          
+        </div>
+        <div class="col-2 mx-auto">
+          <h5 class="text-light mt-5"><b class="text-dark">Life at FoodieHub</b><br>Explore with FoodieHub<br>FoodieHub News<br>Snackable</h5>
+          
+        </div>
+        <div class="col-2 mx-auto">
+          <h5 class="text-light mt-5"><b class="text-dark">Links</b><i class="fa-solid fa-link link-dark"></i><br>Instagram<i class="fa-brands fa-instagram"></i><br>Twitter<i class="fa-brands fa-twitter"></i><br>Facebook<i class="fa-brands fa-facebook"></i></h5>
+          
+        </div>
+
+      </div>
+      <div class="row">
+      <div class=" col-12 text-center text-light fs-5 p-5" >
+        
+        <b>© 2024 FoodieHub. All rights reserved.</b>
+      </div>
+      </div>
+    </footer>
+  </div>
+
+
+
+</body>
+
+</html>
